@@ -1,0 +1,18 @@
+# systemd unit for a VPS. Adjust User and paths, then:
+#   sudo cp deploy/chaparyar.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now chaparyar
+[Unit]
+Description=Chaparyar Telegram userbot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=chaparyar
+WorkingDirectory=/opt/chaparyar
+ExecStart=/opt/chaparyar/.venv/bin/python main.py
+Environment=PYTHONUNBUFFERED=1
+Restart=on-failure
+RestartSec=15
+
+[Install]
+WantedBy=multi-user.target
