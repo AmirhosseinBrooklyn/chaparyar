@@ -25,7 +25,7 @@ The name comes from the *chapar*, the relay couriers of ancient Persia.
 
 ## Contents
 
-[Features](#-features) · [How it works](#-how-it-works) · [Requirements](#-requirements) · [Quick start](#-quick-start) · [Configuration](#-configuration) · [Deployment](#-deployment) · [Commands](#-commands) · [Project layout](#-project-layout) · [Security](#-security-and-privacy) · [Limitations](#-limitations) · [Troubleshooting](#-troubleshooting) · [Contributing](#-contributing)
+[Features](#-features) · [How it works](#️-how-it-works) · [Requirements](#-requirements) · [Quick start](#-quick-start) · [Configuration](#-configuration) · [Deployment](#-deployment) · [Commands](#-commands) · [Project layout](#-project-layout) · [Security](#-security-and-privacy) · [Limitations](#️-limitations) · [Troubleshooting](#-troubleshooting) · [Contributing](#-contributing)
 
 ## ✨ Features
 
