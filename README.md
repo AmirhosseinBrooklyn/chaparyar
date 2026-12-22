@@ -9,10 +9,10 @@
 **Your personal Telegram courier, self-hosted.**
 
 [![CI](https://github.com/AmirhosseinBrooklyn/chaparyar/actions/workflows/ci.yml/badge.svg)](https://github.com/AmirhosseinBrooklyn/chaparyar/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-f5b942?style=flat-square)](LICENSE)
-![Python](https://img.shields.io/badge/Python-3.9%20–%203.12-3776ab?style=flat-square&logo=python&logoColor=white)
-![Pyrogram](https://img.shields.io/badge/Pyrogram-2.0.106-38bdf8?style=flat-square)
-![SQLite](https://img.shields.io/badge/SQLite-local-003b57?style=flat-square&logo=sqlite&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-f5b942?style=flat)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3.9%20–%203.12-3776ab?style=flat&logo=python&logoColor=white)
+![Pyrogram](https://img.shields.io/badge/Pyrogram-2.0.106-38bdf8?style=flat)
+![SQLite](https://img.shields.io/badge/SQLite-local-003b57?style=flat&logo=sqlite&logoColor=white)
 
 </div>
 
@@ -206,4 +206,4 @@ python -m unittest discover -s tests
 
 [MIT](LICENSE). Dependencies keep their own licenses (Pyrogram and TgCrypto are LGPL-3.0).
 
-Built by [Amirhossein Beheshti (Brooklyn)](https://github.com/AmirhosseinBrooklyn).
+Built by [Brooklyn](https://github.com/AmirhosseinBrooklyn).
