@@ -11,10 +11,10 @@
 **پیک شخصی تلگرام شما، روی سرور خودتان.**
 
 [![CI](https://github.com/AmirhosseinBrooklyn/chaparyar/actions/workflows/ci.yml/badge.svg)](https://github.com/AmirhosseinBrooklyn/chaparyar/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-f5b942?style=flat-square)](LICENSE)
-![Python](https://img.shields.io/badge/Python-3.9%20–%203.12-3776ab?style=flat-square&logo=python&logoColor=white)
-![Pyrogram](https://img.shields.io/badge/Pyrogram-2.0.106-38bdf8?style=flat-square)
-![SQLite](https://img.shields.io/badge/SQLite-local-003b57?style=flat-square&logo=sqlite&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-f5b942?style=flat)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3.9%20–%203.12-3776ab?style=flat&logo=python&logoColor=white)
+![Pyrogram](https://img.shields.io/badge/Pyrogram-2.0.106-38bdf8?style=flat)
+![SQLite](https://img.shields.io/badge/SQLite-local-003b57?style=flat&logo=sqlite&logoColor=white)
 
 </div>
 
@@ -227,6 +227,6 @@ Issue و Pull Request پذیرفته می‌شود. [راهنمای مشارکت
 
 مجوز [MIT](LICENSE). وابستگی‌ها مجوز خود را دارند (Pyrogram و TgCrypto: LGPL-3.0).
 
-ساخته‌ی [امیرحسین بهشتی (Brooklyn)](https://github.com/AmirhosseinBrooklyn).
+ساخته‌ی [Brooklyn](https://github.com/AmirhosseinBrooklyn).
 
 </div>
